@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%2314213d%27/%3E%3Ctext x=%2716%27 y=%2723%27 font-size=%2720%27 text-anchor=%27middle%27 fill=%27%23f2b134%27 font-family=%27sans-serif%27 font-weight=%27bold%27%3ECY%3C/text%3E%3C/svg%3E">
+<title>Connor Yetter | UX Portfolio</title>
+<meta name="description" content="UX portfolio of Connor Yetter, computer science student and Marine Corps veteran.">
+<style>
+:root{--navy:#14213d;--navy2:#22345c;--amber:#f2b134;--bg:#f6f4ef;--card:#fff;--ink:#1b1f2a;--mute:#555d6c;--line:#e1ddd2}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--navy2)}a:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+a.skip{position:absolute;left:-999px}a.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+nav{position:sticky;top:0;background:var(--navy);display:flex;gap:4px;padding:0 12px;overflow-x:auto;z-index:5}
+nav a{color:#dfe5f2;text-decoration:none;padding:16px 14px;font-weight:600;font-size:15px;white-space:nowrap;border-bottom:3px solid transparent}
+nav a:hover{color:#fff;border-bottom-color:var(--amber)}
+header{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;padding:72px 24px}
+.wrap{max-width:960px;margin:0 auto}
+header h1{font-size:clamp(34px,6vw,54px);line-height:1.1;margin:0 0 12px}
+header p{font-size:20px;color:#cfd6e6;max-width:680px;margin:0}
+section{padding:56px 24px;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(26px,4vw,34px);color:var(--navy);margin:0 0 16px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:600px){.proj{padding:18px}header{padding:48px 16px}section{padding:40px 16px}}
+h3{font-size:22px;color:var(--navy);margin:0 0 6px}h4{margin:20px 0 6px;color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.tag{display:inline-block;background:#eaf0fb;color:var(--navy);border-radius:999px;padding:3px 12px;font-size:14px;margin:0 6px 6px 0}
+figure{margin:18px 0}figure img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#fff}
+figcaption{font-size:14px;color:var(--mute);text-align:center;margin-top:6px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;margin-bottom:28px}
+.btn{display:inline-block;background:var(--amber);color:var(--navy);font-weight:800;padding:12px 20px;border-radius:12px;text-decoration:none;margin:8px 8px 0 0}
+footer{padding:28px 24px;color:var(--mute);text-align:center}
+</style>
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+<nav aria-label="Sections"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#mos">MOS Translator</a><a href="#store">Store App</a><a href="#procmon">procmon</a><a href="#contact">Contact</a></nav>
+<header><div class="wrap">
+<h1>Connor Yetter</h1>
+<p>Computer science student at Montana State University and Marine Corps veteran. I design and build tools around what real users need.</p>
+<p style="margin-top:20px"><a class="btn" href="#projects">See my projects</a></p>
+</div></header>
+<main>
+<section id="about"><div class="wrap">
+<h2>About me</h2>
+<p>I served in the Marine Corps as an infantryman and later as a special operations Marine. That work taught me to explain complicated tasks clearly and to work from the needs of the people on the ground.</p>
+<p>After service I came back to school for computer science. I noticed that veterans often struggle to describe their experience in words civilian employers understand. That gap became my UX course project, and it shaped how I work now: start with real people, test early, and keep the interface simple.</p>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills and experience</h2>
+<div class="grid">
+<div class="card"><h4>UX methods</h4><span class="tag">User interviews</span><span class="tag">Empathy maps</span><span class="tag">Personas</span><span class="tag">Mind mapping</span><span class="tag">Low and high-fidelity prototypes</span><span class="tag">Usability testing</span><span class="tag">Nielsen's 10 heuristics</span><span class="tag">UX laws</span></div>
+<div class="card"><h4>Build</h4><span class="tag">HTML / CSS / JavaScript</span><span class="tag">React and Next.js</span><span class="tag">C</span><span class="tag">Python</span><span class="tag">Git and GitHub</span></div>
+<div class="card"><h4>Systems</h4><span class="tag">Linux administration</span><span class="tag">Apache, MariaDB, BIND</span><span class="tag">Containers (podman)</span></div>
+<div class="card"><h4>Experience</h4><p>U.S. Marine Corps: infantry, then special operations. Team leadership, clear briefings, and working under pressure.</p></div>
+</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Key projects</h2>
+
+<article class="proj" id="mos">
+<h3>1. MOS Skills Translator (UX course project)</h3>
+<p><strong>The problem.</strong> Infantry and special operations veterans have strong skills, but their resumes use military language such as "fire team leader" that civilian employers and applicant tracking systems do not recognize.</p>
+<p><strong>The solution.</strong> A resume and interview translation app. The veteran enters an MOS, rank and duties, and gets civilian wording they can use.</p>
+<p><strong>Tools.</strong> Interviews and surveys, Adobe Express for the report, an interactive HTML prototype, Python for test analysis.</p>
+<h4>Process</h4>
+<ul>
+<li><strong>Empathize:</strong> interviewed 5 infantry and special operations Marines (ages 23 to 32) and built an empathy map for each.</li>
+<li><strong>Define:</strong> combined the findings into one persona, an early-career veteran with high skill that is hard to translate, and a business model canvas.</li>
+<li><strong>Ideate:</strong> mind mapping and the Walt Disney method (dreamer, realist, critic).</li>
+<li><strong>Prototype:</strong> low-fidelity sketches, then a clickable high-fidelity prototype. I checked every screen against all 10 usability heuristics and applied several UX laws, including Hick's law and Jacob's law.</li>
+<li><strong>Test (in progress):</strong> a usability study with 5 veterans doing 3 tasks each. I record time, errors and a 1 to 5 trust rating, and analyze them in Python with means, standard deviations and charts.</li>
+</ul>
+<figure><img src="assets/empathy-1.png" alt="Empathy map for a participant"><figcaption>Empathy map from the interviews</figcaption></figure>
+<figure><img src="assets/mindmap.png" alt="Mind map of app ideas"><figcaption>Mind map from the Ideate stage</figcaption></figure>
+<figure><img src="assets/lowfi.png" alt="Low-fidelity sketches"><figcaption>Low-fidelity sketches</figcaption></figure>
+<figure><img src="assets/proto_home.png" alt="Prototype home screen"><figcaption>High-fidelity prototype: home</figcaption></figure>
+<figure><img src="assets/proto_results.png" alt="Prototype results screen"><figcaption>High-fidelity prototype: translated results</figcaption></figure>
+<a class="btn" href="https://connory-msu.github.io/mos-skills-translator-ux/">Full case study</a>
+<a class="btn" href="https://new.express.adobe.com/webpage/ydEsY4OZpz67a">Adobe Express report</a>
+</article>
+
+<article class="proj" id="store">
+<h3>2. Online store app (web development course)</h3>
+<p><strong>The problem.</strong> Build a small store that shoppers can browse without confusion on any screen size.</p>
+<p><strong>Tools.</strong> Next.js, React, a public product API, Vercel for deployment.</p>
+<h4>Process</h4>
+<ul>
+<li>Planned three pages: a counter, a product store and a link page, each with one clear purpose.</li>
+<li>Used the app router and client components so the page responds without reloads.</li>
+<li>Kept the layout simple and consistent so users always know where they are (visibility of system status, consistency and standards).</li>
+<li>Deployed and checked the live site on desktop and phone widths.</li>
+</ul>
+<a class="btn" href="https://nextjshw.vercel.app">Live site</a>
+</article>
+
+<article class="proj" id="procmon">
+<h3>3. procmon (operating systems course)</h3>
+<p><strong>The problem.</strong> Show a user which of their processes are running, in a terminal, without overwhelming them or letting them break anything.</p>
+<p><strong>Tools.</strong> C, the Linux <code>/proc</code> filesystem, a pseudo-terminal test harness.</p>
+<h4>Process</h4>
+<ul>
+<li>Designed two modes: a live table that refreshes every 2 seconds, and a command mode with short commands such as <code>list</code> and <code>quit</code>.</li>
+<li>Made the tool read-only so mistakes cannot harm the system (error prevention).</li>
+<li>Handled bad input with clear messages, and escaped unsafe characters in process names.</li>
+<li>Tested the interactive behavior and wrote a test report.</li>
+</ul>
+</article>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p><a href="https://github.com/ConnorY-MSU">GitHub: ConnorY-MSU</a></p>
+</div></section>
+</main>
+<footer>Connor Yetter, Montana State University</footer>
+</body>
+</html>
